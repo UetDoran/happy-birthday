@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chúc Mừng Sinh Nhật!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <div class="balloons" aria-hidden="true">
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+    <span class="balloon b5"></span>
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <p class="badge">Happy Birthday</p>
+      <h1 class="title">Chúc Mừng Sinh Nhật<span id="recipient-name"></span>!</h1>
+      <p class="subtitle">
+        Chúc bạn một tuổi mới thật nhiều sức khỏe, niềm vui và những khoảnh khắc đáng nhớ.
+      </p>
+    </header>
+
+    <section class="cake-section" aria-label="Bánh sinh nhật tương tác">
+      <div class="cake" id="cake">
+        <div class="candles" id="candles">
+          <div class="candle">
+            <span class="flame"></span>
+          </div>
+          <div class="candle">
+            <span class="flame"></span>
+          </div>
+          <div class="candle">
+            <span class="flame"></span>
+          </div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+
+      <div class="controls">
+        <button id="blow-btn" class="btn btn-primary" type="button">
+          Thổi nến &amp; Ước nguyện
+        </button>
+        <button id="music-btn" class="btn btn-secondary" type="button">
+          Phát nhạc sinh nhật
+        </button>
+      </div>
+      <p id="wish-status" class="wish-status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-label="Thiệp chúc mừng">
+      <h2 class="card-title">Gửi đến bạn đôi lời chúc</h2>
+      <p class="card-message" id="card-message">
+        Mong rằng mỗi ngày trong tuổi mới đều mang đến cho bạn nụ cười rạng rỡ,
+        những cơ hội tuyệt vời và thật nhiều bình an bên gia đình, bạn bè.
+      </p>
+      <div class="wishes-grid">
+        <article class="wish-item">
+          <h3>Sức khỏe</h3>
+          <p>Luôn tràn đầy năng lượng, tinh thần lạc quan và an yên mỗi ngày.</p>
+        </article>
+        <article class="wish-item">
+          <h3>May mắn</h3>
+          <p>Mọi dự định và ước mơ đều thuận lợi, gặt hái thật nhiều thành công.</p>
+        </article>
+        <article class="wish-item">
+          <h3>Hạnh phúc</h3>
+          <p>Trọn vẹn niềm vui bên những người thân yêu nhất của bạn.</p>
+        </article>
+      </div>
+      <p class="signature" id="sender-name"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Mẹo: Thêm <code>?to=Tên&amp;from=NgườiGửi</code> vào cuối link để cá nhân hóa thiệp.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
