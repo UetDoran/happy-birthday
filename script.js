@@ -1,20 +1,3 @@
-// Personalize via URL query params: ?to=Lan&from=Minh
-const params = new URLSearchParams(window.location.search);
-const toName = params.get("to")?.trim();
-const fromName = params.get("from")?.trim();
-
-const recipientEl = document.getElementById("recipient-name");
-const senderEl = document.getElementById("sender-name");
-
-if (toName) {
-  recipientEl.textContent = ` ${toName}`;
-  document.title = `Chúc Mừng Sinh Nhật ${toName}!`;
-}
-
-if (fromName) {
-  senderEl.textContent = `— Thân gửi từ ${fromName}`;
-}
-
 // Confetti engine
 const canvas = document.getElementById("confetti-canvas");
 const ctx = canvas.getContext("2d");

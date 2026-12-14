@@ -337,29 +337,6 @@ body {
   line-height: 1.5;
 }
 
-.signature {
-  margin-top: 1.5rem;
-  text-align: right;
-  font-family: "Dancing Script", cursive;
-  font-size: 1.5rem;
-  color: var(--accent);
-}
-
-.footer {
-  margin-top: 2rem;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  text-align: center;
-  z-index: 5;
-}
-
-.footer code {
-  background: rgba(255, 255, 255, 0.75);
-  padding: 0.15rem 0.4rem;
-  border-radius: 6px;
-  font-size: 0.82rem;
-}
-
 @keyframes fadeSlide {
   from {
     opacity: 0;
